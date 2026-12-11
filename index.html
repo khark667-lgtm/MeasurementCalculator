@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Measurement Calculator</title>
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!--======================== body body body ==============================-->
+<!--======================== ==================== ========================-->
+<!--======================== header header header ========================-->
+
+<header class="hero">
+
+  <div id="hero-content">
+    <h1>Measurement Calculator</h1>
+    <p>Convert length and area measurements between different units.
+       Enter your measurements, select the required options,
+        and get your result.
+    </p>
+  </div>
+
+</header>
+
+<!--======================== header header header ========================-->
+<!--======================== ==================== ========================-->
+<!--======================== measurement-section =========================-->
+<main>
+  <section class="measurement-section" id="measurement-converter">
+
+    <h2>Measurement Converter</h2>
+
+<!-- Converter Tabs -->
+
+    <div id="converter-tabs">
+
+      <button
+        type="button"
+        id="length-mode"
+        data-mode="length"
+        class="mode-button is-active"
+        > ↔ Length</button>
+
+      <button
+        type="button"
+        id="area-mode"
+        data-mode="area"
+        class="mode-button"
+        > ▦ Area</button>
+
+    </div>
+
+      <!-- Converter Form -->
+
+    <form id="converter-form">
+
+      <div class="form-group">
+
+        <label for="measurement-value">Enter Value</label>
+
+              <input 
+                type="number"
+                id="measurement-value"
+                name="measurementValue"
+                min="0"
+                step="any"
+                required>   
+        </div>   
+
+        <!-- Units -->
+
+      <div class="from-unit-group">
+
+          <div class="unit-option-group" id="length-from-field">
+
+              <label for="length-from-unit">From Unit</label>
+
+              <select id="length-from-unit">
+
+                  <option value="mm">Millimeter (mm)</option>
+                  <option value="cm">Centimeter (cm)</option>
+                  <option value="m" selected>Meter (m)</option>
+                  <option value="km">Kilometer (km)</option>
+                  <option value="ft">Foot (ft)</option>
+                  <option value="in">Inch (in)</option>
+                  <option value="mi">Mile (mi)</option>
+
+              </select>
+
+          </div>
+
+
+          <div class="unit-option-group" id="area-from-field" hidden>
+
+              <label for="area-from-unit">From Unit</label>
+
+              <select id="area-from-unit">
+
+                  <option value="m2" selected>Square Meter (m²)</option>
+                  <option value="km2">Square Kilometer (km²)</option>
+                  <option value="ha">Hectare (ha)</option>
+                  <option value="acre">Acre</option>
+                  <option value="ft2">Square Foot (ft²)</option>
+
+              </select>
+
+          </div>
+
+      </div>
+
+
+      <div class="to-unit-group">
+
+          <div class="unit-option-group" id="length-to-field">
+
+              <label for="length-to-unit">To Unit</label>
+
+              <select id="length-to-unit">
+
+                  <option value="mm">Millimeter (mm)</option>
+                  <option value="cm">Centimeter (cm)</option>
+                  <option value="m">Meter (m)</option>
+                  <option value="km" selected>Kilometer (km)</option>
+                  <option value="ft">Foot (ft)</option>
+                  <option value="in">Inch (in)</option>
+                  <option value="mi">Mile (mi)</option>
+
+              </select>
+
+          </div>
+
+
+          <div class="unit-option-group" id="area-to-field" hidden>
+
+              <label for="area-to-unit">To Unit</label>
+
+              <select id="area-to-unit">
+
+                  <option value="m2">Square Meter (m²)</option>
+                  <option value="km2" selected>Square Kilometer (km²)</option>
+                  <option value="ha">Hectare (ha)</option>
+                  <option value="acre">Acre</option>
+                  <option value="ft2">Square Foot (ft²)</option>
+
+              </select>
+
+          </div>
+
+      </div>
+
+           <!-- Units -->
+
+            <button type="submit" id="convert-button">Convert</button>
+
+    </form>
+
+<!-- Conversion Result -->
+
+    <div id="conversion-result-panel">
+
+      <h3>Result</h3>
+      <p id="conversion-result">...</p>
+
+    </div>
+
+  </section>
+</main>
+
+
+</body>
+</html>

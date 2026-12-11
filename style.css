@@ -1,0 +1,181 @@
+:root {
+    --primary-color: #14263E;
+    --accent-color: #2563EB;
+
+    --page-background: #F3F6FB;
+    --surface-color: #FFFFFF;
+
+    --text-color: #172033;
+    --muted-color: #64748B;
+
+    --border-color: #E2E8F0;
+    --success-color: #15803D;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    margin: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: var(--text-color);
+    background-color: var(--page-background);
+
+    line-height: 1.6;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/*============================================*/
+/* Hero Section */
+/*============================================*/
+
+.hero {
+    min-height: 20vh;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--primary-color);
+
+}
+
+#hero-content {
+    width: 70%;
+    text-align: center;
+}
+
+#hero-content h1 {
+    
+    color: var(--surface-color);
+}
+
+#hero-content p{
+    color: var(--border-color);
+}
+
+/*============================================*/
+/* Main Section */
+/*============================================*/
+
+
+main {
+    padding: 2rem 1.25rem;
+    max-width: 700px;
+    width: 100%;
+}
+
+.measurement-section{
+    border: 1px solid var(--border-color);
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    padding: 10px;
+    border-radius: 10px;
+
+    display: grid;
+    grid-template-areas:
+        "title tabs"
+        "form form"
+        "result result";
+}
+
+
+
+#converter-form {
+        grid-area: form;
+
+    display: grid;
+    grid-template-areas:
+        "value value"
+        "from to"
+        "button button";
+}
+
+
+
+.measurement-section h2 {
+    grid-area: title;
+    margin-right: 5px;
+}
+
+#converter-tabs {
+    grid-area: tabs;
+    align-self: center;
+    justify-self: end;
+}
+
+.form-group {
+    grid-area: value;
+}
+
+.from-unit-group {
+    grid-area: from;
+}
+
+.to-unit-group {
+    grid-area: to;
+}
+
+#convert-button {
+    grid-area: button;
+    padding: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#conversion-result-panel {
+    grid-area: result; 
+}
+
+#conversion-result-panel h3{
+    grid-area: resulth3;
+}
+
+.from-unit-group,
+.to-unit-group,
+.form-group {
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+}
+
+
+button:hover {
+    background-color: rgb(9, 98, 108);
+    color: #E2E8F0;
+}
+
+
+
+
+#conversion-result-panel h3{
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+
+}
+
+
+#conversion-result {
+    height: 30px;
+    border: 1px solid #64748B;
+    margin-top: 0px;
+    padding: 5px;
+}
